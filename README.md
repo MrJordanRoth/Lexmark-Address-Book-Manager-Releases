@@ -40,3 +40,11 @@ The application checks this repository automatically on startup and will prompt 
 - **Verify Download Integrity (SHA-256):** Each release includes the file's SHA-256 checksum in the release notes. To verify your download hasn't been modified, open PowerShell in the folder containing the file and run:
   ```powershell
   Get-FileHash .\Lex-AddressBook-Manager.exe -Algorithm SHA256
+
+## Disclaimer & Limitation of Liability
+
+This software is provided **"AS IS"**, without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement.
+
+- **Use at Your Own Risk:** This tool modifies, adds, and deletes data directly on networked printers via their EWS API. Always **back up your existing address book** (via CSV export or the printer's web interface) before making bulk changes or running cleanup operations.
+- **No Liability:** In no event shall the author(s) be liable for any claim, damages, data loss, printer misconfiguration, downtime, or other liability arising from the use or misuse of this software.
+- **Not Affiliated with Lexmark:** This is an independent, unofficial utility and is not affiliated with, endorsed by, or supported by Lexmark International, Inc. All product names and trademarks are the property of their respective owners.
