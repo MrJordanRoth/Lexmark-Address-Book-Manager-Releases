@@ -2,6 +2,8 @@
 
 Official binary releases for **Lexmark Address Book & Group Manager** (Windows 10 / Windows 11).
 
+A lightweight Windows GUI tool for managing Individual Contacts and Contact Groups directly on Lexmark printers (CX / MX / XC series) via the WebGlue EWS API.
+
 ## Download
 
 1. Go to the **[Releases](../../releases/latest)** page.
@@ -9,3 +11,27 @@ Official binary releases for **Lexmark Address Book & Group Manager** (Windows 1
 3. Run the executable directly—no installation or PowerShell configuration required.
 
 The application checks this repository automatically on startup and will prompt you whenever a newer release is available.
+
+## Features (v1.1.0)
+
+* **Contacts & Groups Management:** Add, edit, delete, search, bulk upload via CSV, and back up Individual Contacts and Contact Groups directly on the printer.
+* **Show Advanced Toggle:** Keeps both grids clean with friendly headers by default; check **Show Advanced** to reveal internal WebGlue fields (`GUID`, `Type`, `Username`, `Account Type`, Group `ID`).
+* **Group-Aware Cleanup Tool:** Detects duplicate contacts (by email or name) and stray CSV header/placeholder rows. Prefers keeping entries already assigned to groups and automatically re-links group memberships before deleting duplicates.
+* **Send to Printer (Batch Transfer):** Clone contacts and groups to a single printer or a `.txt` list of printer IPs.
+  * **Dry-Run Mode:** Test connectivity and authentication without uploading any changes (works offline before connecting to a source printer).
+  * **CSV Batch Log Export:** Save timestamped per-printer results (`Success` / `Failed` + error details) after each run.
+* **Saved Printer Profiles:** Save friendly names, IPs/hostnames, usernames, and HTTPS preferences locally for quick access.
+
+## Requirements & Compatibility
+
+* **OS:** Windows 10 or Windows 11 (64-bit) with .NET Framework 4.x (built into Windows).
+* **Network:** Access to the printer's EWS (port `443` for HTTPS or `80` for HTTP).
+* **Permissions:** Printer admin credentials (if authentication is enabled on the device).
+* **Supported Devices:** Lexmark CX / MX / XC series and other WebGlue-based EWS printers.
+
+## Security & Notes
+
+* **No Passwords Stored:** Saved profiles are stored locally at `%AppData%\LexmarkAddressBookManager\profiles.json` and contain only the profile name, IP/hostname, admin username, and HTTPS preference. Passwords are never written to disk.
+* **Self-Signed Certificates:** The app automatically trusts self-signed HTTPS printer certificates for compatibility with standard internal printer setups.
+* **Windows SmartScreen:** Because the executable is unsigned, Windows may display a SmartScreen prompt on first launch—click **More info → Run anyway** to proceed.
+* **Batch `.txt` IP List Format:** List one IP address or hostname per line. Blank lines and lines starting with `#` are ignored.
