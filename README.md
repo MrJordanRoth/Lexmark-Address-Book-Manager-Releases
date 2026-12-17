@@ -47,4 +47,4 @@ This software is provided **"AS IS"**, without warranty of any kind, express or 
 
 - **Use at Your Own Risk:** This tool modifies, adds, and deletes data directly on networked printers via their EWS API. Always **back up your existing address book** (via CSV export or the printer's web interface) before making bulk changes or running cleanup operations.
 - **No Liability:** In no event shall the author(s) be liable for any claim, damages, data loss, printer misconfiguration, downtime, or other liability arising from the use or misuse of this software.
-- **Not Affiliated with Lexmark:** This is an independent, unofficial utility and is not affiliated with, endorsed by, or supported by Lexmark International, Inc. All product names and trademarks are the property of their respective owners.
+- **Not Affiliated with Lexmark or Xerox:** This is an independent, unofficial utility and is not affiliated with, endorsed by, or supported by Lexmark International, Inc. or Xerox Holdings Corporation. All product names and trademarks are the property of their respective owners.
