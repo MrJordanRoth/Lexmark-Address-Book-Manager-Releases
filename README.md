@@ -12,6 +12,8 @@ A lightweight Windows GUI tool for managing Individual Contacts and Contact Grou
 
 The application checks this repository automatically on startup and will prompt you whenever a newer release is available.
 
+> **Tip:** Hyphens are used in `Lex-AddressBook-Manager.exe` instead of spaces for reliable GitHub download links, command-line compatibility, and smooth auto-updating. For a friendlier name, right-click the file → **Send to → Desktop (create shortcut)** and rename the *shortcut* to **Lexmark Address Book Manager** (keep the original `.exe` filename unchanged).
+
 ## Features (v1.1.0)
 
 * **Contacts & Groups Management:** Add, edit, delete, search, bulk upload via CSV, and back up Individual Contacts and Contact Groups directly on the printer.
