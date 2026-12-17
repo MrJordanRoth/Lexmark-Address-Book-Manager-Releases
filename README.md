@@ -33,7 +33,10 @@ The application checks this repository automatically on startup and will prompt 
 
 ## Security & Notes
 
-* **No Passwords Stored:** Saved profiles are stored locally at `%AppData%\LexmarkAddressBookManager\profiles.json` and contain only the profile name, IP/hostname, admin username, and HTTPS preference. Passwords are never written to disk.
-* **Self-Signed Certificates:** The app automatically trusts self-signed HTTPS printer certificates for compatibility with standard internal printer setups.
-* **Windows SmartScreen:** Because the executable is unsigned, Windows may display a SmartScreen prompt on first launch—click **More info → Run anyway** to proceed.
-* **Batch `.txt` IP List Format:** List one IP address or hostname per line. Blank lines and lines starting with `#` are ignored.
+- **No Passwords Stored:** Saved profiles are stored locally at `%AppData%\LexmarkAddressBookManager\profiles.json` and contain only the profile name, IP/hostname, admin username, and HTTPS preference. Passwords are never written to disk.
+- **Self-Signed Certificates:** The app automatically trusts self-signed HTTPS printer certificates for compatibility with standard internal printer setups.
+- **Windows SmartScreen:** Because the executable is unsigned, Windows may display a SmartScreen prompt on first launch—click **More info → Run anyway** to proceed.
+- **Batch `.txt` IP List Format:** List one IP address or hostname per line. Blank lines and lines starting with `#` are ignored.
+- **Verify Download Integrity (SHA-256):** Each release includes the file's SHA-256 checksum in the release notes. To verify your download hasn't been modified, open PowerShell in the folder containing the file and run:
+  ```powershell
+  Get-FileHash .\Lex-AddressBook-Manager.exe -Algorithm SHA256
