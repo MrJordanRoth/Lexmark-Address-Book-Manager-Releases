@@ -18,15 +18,16 @@ The application checks this repository automatically on startup and will prompt 
 
 > **Tip:** Hyphens are used in `Lex-AddressBook-Manager.exe` instead of spaces for reliable GitHub download links, command-line compatibility, and smooth auto-updating. For a friendlier name, right-click the file → **Send to → Desktop (create shortcut)** and rename the *shortcut* to **Lexmark Address Book Manager** (keep the original `.exe` filename unchanged).
 
-## Features (v1.1.0)
+## Features (v1.2.0)
 
-* **Contacts & Groups Management:** Add, edit, delete, search, bulk upload via CSV, and back up Individual Contacts and Contact Groups directly on the printer.
-* **Show Advanced Toggle:** Keeps both grids clean with friendly headers by default; check **Show Advanced** to reveal internal WebGlue fields (`GUID`, `Type`, `Username`, `Account Type`, Group `ID`).
-* **Group-Aware Cleanup Tool:** Detects duplicate contacts (by email or name) and stray CSV header/placeholder rows. Prefers keeping entries already assigned to groups and automatically re-links group memberships before deleting duplicates.
-* **Send to Printer (Batch Transfer):** Clone contacts and groups to a single printer or a `.txt` list of printer IPs.
-  * **Dry-Run Mode:** Test connectivity and authentication without uploading any changes (works offline before connecting to a source printer).
-  * **CSV Batch Log Export:** Save timestamped per-printer results (`Success` / `Failed` + error details) after each run.
-* **Saved Printer Profiles:** Save friendly names, IPs/hostnames, usernames, and HTTPS preferences locally for quick access.
+- **Online & Offline Mode:** Create, import, edit, clean up, and export both **Individual Contacts** and **Contact Groups** locally without connecting to a printer first—great for staging new fleets or editing CSV backups offline.
+- **Contacts & Groups Management:** Add, edit, delete, search, import/bulk upload via CSV, and export/back up Individual Contacts and Contact Groups. In Offline Mode, Contact Groups are automatically built from the CSV `membership` column and can be edited freely before pushing to a device.
+- **Show Advanced Toggle:** Keeps both grids clean with friendly headers by default; check **Show Advanced** to reveal internal WebGlue fields (`GUID`, `Type`, `Username`, `Account Type`, Group `ID`).
+- **Group-Aware Cleanup Tool:** Works both online and offline to detect duplicate contacts (by email or name) and stray CSV header/placeholder rows. Prefers keeping entries already assigned to groups and automatically re-links group memberships before deleting duplicates.
+- **Send to Printer (Batch Transfer):** Push contacts and groups from either a connected printer or your offline workspace to a single printer or a `.txt` list of printer IPs.
+  - **Dry-Run Mode:** Test connectivity and authentication without uploading any changes.
+  - **CSV Batch Log Export:** Save timestamped per-printer results (`Success` / `Failed` + error details) after each run.
+- **Saved Printer Profiles:** Save friendly names, IPs/hostnames, usernames, and HTTPS preferences locally for quick access.
 
 ## Requirements & Compatibility
 
