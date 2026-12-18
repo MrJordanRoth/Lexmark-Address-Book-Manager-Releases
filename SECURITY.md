@@ -6,7 +6,7 @@ Security updates and bug fixes are provided for the latest release only. Users a
 
 | Version | Supported          |
 | ------- | ------------------ |
-| 1.1.x   | :white_check_mark: |
+| 1.2.x   | :white_check_mark: |
 | < 1.1.0 | :x:                |
 
 ## Reporting a Vulnerability
