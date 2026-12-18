@@ -1,3 +1,7 @@
+[![Latest Release](https://img.shields.io/github/v/release/MrJordanRoth/Lexmark-Address-Book-Manager-Releases?label=Latest%20Release)](https://github.com/MrJordanRoth/Lexmark-Address-Book-Manager-Releases/releases/latest)
+[![Total Downloads](https://img.shields.io/github/downloads/MrJordanRoth/Lexmark-Address-Book-Manager-Releases/total?label=Total%20Downloads)](https://github.com/MrJordanRoth/Lexmark-Address-Book-Manager-Releases/releases)
+[![Latest Release Downloads](https://img.shields.io/github/downloads/MrJordanRoth/Lexmark-Address-Book-Manager-Releases/latest/total?label=Latest%20Downloads)](https://github.com/MrJordanRoth/Lexmark-Address-Book-Manager-Releases/releases/latest)
+
 # Lexmark Address Book Manager — Releases
 
 Official binary releases for **Lexmark Address Book & Group Manager** (Windows 10 / Windows 11).
