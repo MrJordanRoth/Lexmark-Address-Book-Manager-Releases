@@ -1,12 +1,13 @@
 [![Latest Release](https://img.shields.io/github/v/release/MrJordanRoth/Lexmark-Address-Book-Manager-Releases?label=Latest%20Release)](https://github.com/MrJordanRoth/Lexmark-Address-Book-Manager-Releases/releases/latest)
 [![Total Downloads](https://img.shields.io/github/downloads/MrJordanRoth/Lexmark-Address-Book-Manager-Releases/total?label=Total%20Downloads)](https://github.com/MrJordanRoth/Lexmark-Address-Book-Manager-Releases/releases)
-[![Latest Release Downloads](https://img.shields.io/github/downloads/MrJordanRoth/Lexmark-Address-Book-Manager-Releases/latest/total?label=Latest%20Downloads)](https://github.com/MrJordanRoth/Lexmark-Address-Book-Manager-Releases/releases/latest)
 
 # Lexmark Address Book Manager — Releases
 
 Official binary releases for **Lexmark Address Book & Group Manager** (Windows 10 / Windows 11).
 
 A lightweight Windows GUI tool for managing Individual Contacts and Contact Groups directly on Lexmark printers (CX / MX / XC series) via the WebGlue EWS API.
+
+![Lexmark Address Book Manager Main Window](assets/screenshot-main.png)
 
 ## Download
 
@@ -29,12 +30,18 @@ The application checks this repository automatically on startup and will prompt 
   - **CSV Batch Log Export:** Save timestamped per-printer results (`Success` / `Failed` + error details) after each run.
 - **Saved Printer Profiles:** Save friendly names, IPs/hostnames, usernames, and HTTPS preferences locally for quick access.
 
+### Offline Group Creation & Batch Transfer
+
+![Create Offline Contact Group Dialog](assets/screenshot-groups.png)
+
+![Send Offline Address Book to Printer Dialog](assets/screenshot-batch.png)
+
 ## Requirements & Compatibility
 
-* **OS:** Windows 10 or Windows 11 (64-bit) with .NET Framework 4.x (built into Windows).
-* **Network:** Access to the printer's EWS (port `443` for HTTPS or `80` for HTTP).
-* **Permissions:** Printer admin credentials (if authentication is enabled on the device).
-* **Supported Devices:** Lexmark CX / MX / XC series and other WebGlue-based EWS printers.
+- **OS:** Windows 10 or Windows 11 (64-bit) with .NET Framework 4.x (built into Windows).
+- **Network:** Access to the printer's EWS (port `443` for HTTPS or `80` for HTTP).
+- **Permissions:** Printer admin credentials (if authentication is enabled on the device).
+- **Supported Devices:** Lexmark CX / MX / XC series and other WebGlue-based EWS printers.
 
 ## Security & Notes
 
@@ -45,6 +52,7 @@ The application checks this repository automatically on startup and will prompt 
 - **Verify Download Integrity (SHA-256):** Each release includes the file's SHA-256 checksum in the release notes. To verify your download hasn't been modified, open PowerShell in the folder containing the file and run:
   ```powershell
   Get-FileHash .\Lex-AddressBook-Manager.exe -Algorithm SHA256
+  ```
 
 ## Disclaimer & Limitation of Liability
 
